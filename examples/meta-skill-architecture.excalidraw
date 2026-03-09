@@ -1,0 +1,817 @@
+{
+  "type": "excalidraw",
+  "version": 2,
+  "source": "mcp-excalidraw-server",
+  "elements": [
+    {
+      "id": "zone-research",
+      "type": "rectangle",
+      "x": 0,
+      "y": 0,
+      "width": 900,
+      "height": 200,
+      "backgroundColor": "#f8f9fa",
+      "strokeColor": "#868e96",
+      "strokeWidth": 1,
+      "roughness": 0,
+      "opacity": 35,
+      "roundness": {
+        "type": 3
+      },
+      "fillStyle": "solid",
+      "createdAt": "2026-03-09T15:39:10.993Z",
+      "updatedAt": "2026-03-09T15:39:10.993Z",
+      "version": 1
+    },
+    {
+      "id": "zone-label-research",
+      "type": "text",
+      "x": 10,
+      "y": 5,
+      "width": 200,
+      "height": 25,
+      "strokeColor": "#868e96",
+      "roughness": 0,
+      "text": "RESEARCH PHASE",
+      "fontSize": 16,
+      "fontFamily": 3,
+      "createdAt": "2026-03-09T15:39:10.993Z",
+      "updatedAt": "2026-03-09T15:39:10.993Z",
+      "version": 1
+    },
+    {
+      "id": "agent-1",
+      "type": "rectangle",
+      "x": 20,
+      "y": 50,
+      "width": 150,
+      "height": 60,
+      "backgroundColor": "#a5d8ff",
+      "strokeColor": "#1971c2",
+      "strokeWidth": 2,
+      "roughness": 0,
+      "label": {
+        "text": "MCP Tools\nAgent"
+      },
+      "roundness": {
+        "type": 3
+      },
+      "fillStyle": "solid",
+      "createdAt": "2026-03-09T15:39:10.993Z",
+      "updatedAt": "2026-03-09T15:39:10.993Z",
+      "version": 1
+    },
+    {
+      "id": "agent-2",
+      "type": "rectangle",
+      "x": 190,
+      "y": 50,
+      "width": 150,
+      "height": 60,
+      "backgroundColor": "#a5d8ff",
+      "strokeColor": "#1971c2",
+      "strokeWidth": 2,
+      "roughness": 0,
+      "label": {
+        "text": "Visual Styles\nAgent"
+      },
+      "roundness": {
+        "type": 3
+      },
+      "fillStyle": "solid",
+      "createdAt": "2026-03-09T15:39:10.993Z",
+      "updatedAt": "2026-03-09T15:39:10.993Z",
+      "version": 1
+    },
+    {
+      "id": "agent-3",
+      "type": "rectangle",
+      "x": 360,
+      "y": 50,
+      "width": 150,
+      "height": 60,
+      "backgroundColor": "#a5d8ff",
+      "strokeColor": "#1971c2",
+      "strokeWidth": 2,
+      "roughness": 0,
+      "label": {
+        "text": "Codebase Audit\nAgent"
+      },
+      "roundness": {
+        "type": 3
+      },
+      "fillStyle": "solid",
+      "createdAt": "2026-03-09T15:39:10.993Z",
+      "updatedAt": "2026-03-09T15:39:10.993Z",
+      "version": 1
+    },
+    {
+      "id": "agent-4",
+      "type": "rectangle",
+      "x": 530,
+      "y": 50,
+      "width": 150,
+      "height": 60,
+      "backgroundColor": "#a5d8ff",
+      "strokeColor": "#1971c2",
+      "strokeWidth": 2,
+      "roughness": 0,
+      "label": {
+        "text": "Advanced Tech\nAgent"
+      },
+      "roundness": {
+        "type": 3
+      },
+      "fillStyle": "solid",
+      "createdAt": "2026-03-09T15:39:10.993Z",
+      "updatedAt": "2026-03-09T15:39:10.993Z",
+      "version": 1
+    },
+    {
+      "id": "agent-5",
+      "type": "rectangle",
+      "x": 700,
+      "y": 50,
+      "width": 150,
+      "height": 60,
+      "backgroundColor": "#a5d8ff",
+      "strokeColor": "#1971c2",
+      "strokeWidth": 2,
+      "roughness": 0,
+      "label": {
+        "text": "JSON Format\nAgent"
+      },
+      "roundness": {
+        "type": 3
+      },
+      "fillStyle": "solid",
+      "createdAt": "2026-03-09T15:39:10.993Z",
+      "updatedAt": "2026-03-09T15:39:10.993Z",
+      "version": 1
+    },
+    {
+      "id": "research-output",
+      "type": "rectangle",
+      "x": 280,
+      "y": 140,
+      "width": 340,
+      "height": 45,
+      "backgroundColor": "#eebefa",
+      "strokeColor": "#9c36b5",
+      "strokeWidth": 2,
+      "roughness": 0,
+      "label": {
+        "text": "923-line Research Reference"
+      },
+      "roundness": {
+        "type": 3
+      },
+      "fillStyle": "solid",
+      "createdAt": "2026-03-09T15:39:10.994Z",
+      "updatedAt": "2026-03-09T15:39:10.994Z",
+      "version": 1
+    },
+    {
+      "id": "mmjcjnd6xa1dlwptgyn",
+      "type": "arrow",
+      "x": 177.7923456803573,
+      "y": 99.24047470036473,
+      "strokeColor": "#1971c2",
+      "strokeWidth": 1,
+      "roughness": 0,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          167.5971268211036,
+          38.94862806405928
+        ]
+      ],
+      "start": {
+        "id": "agent-1"
+      },
+      "end": {
+        "id": "research-output"
+      },
+      "createdAt": "2026-03-09T15:39:10.994Z",
+      "updatedAt": "2026-03-09T15:39:10.994Z",
+      "version": 1
+    },
+    {
+      "id": "mmjcjnd6qq0fn6irkhg",
+      "type": "arrow",
+      "x": 339.57914236133723,
+      "y": 113.25826618816392,
+      "strokeColor": "#1971c2",
+      "strokeWidth": 1,
+      "roughness": 0,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          52.65989709550729,
+          23.483467623672155
+        ]
+      ],
+      "start": {
+        "id": "agent-2"
+      },
+      "end": {
+        "id": "research-output"
+      },
+      "createdAt": "2026-03-09T15:39:10.994Z",
+      "updatedAt": "2026-03-09T15:39:10.994Z",
+      "version": 1
+    },
+    {
+      "id": "mmjcjnd6uutd0nsf2g",
+      "type": "arrow",
+      "x": 441.8856289601453,
+      "y": 117.87095928079925,
+      "strokeColor": "#1971c2",
+      "strokeWidth": 1,
+      "roughness": 0,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          2.5923784433457513,
+          14.258081438401476
+        ]
+      ],
+      "start": {
+        "id": "agent-3"
+      },
+      "end": {
+        "id": "research-output"
+      },
+      "createdAt": "2026-03-09T15:39:10.994Z",
+      "updatedAt": "2026-03-09T15:39:10.994Z",
+      "version": 1
+    },
+    {
+      "id": "mmjcjnd6w54fp91s3lk",
+      "type": "arrow",
+      "x": 541.5743895637297,
+      "y": 113.75879265156324,
+      "strokeColor": "#1971c2",
+      "strokeWidth": 1,
+      "roughness": 0,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          -42.239688218368485,
+          22.482414696873533
+        ]
+      ],
+      "start": {
+        "id": "agent-4"
+      },
+      "end": {
+        "id": "research-output"
+      },
+      "createdAt": "2026-03-09T15:39:10.994Z",
+      "updatedAt": "2026-03-09T15:39:10.994Z",
+      "version": 1
+    },
+    {
+      "id": "mmjcjnd6m1agwinqpc",
+      "type": "arrow",
+      "x": 692.2459280161409,
+      "y": 101.00680288821039,
+      "strokeColor": "#1971c2",
+      "strokeWidth": 1,
+      "roughness": 0,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          -145.85549239591808,
+          37.02485576204077
+        ]
+      ],
+      "start": {
+        "id": "agent-5"
+      },
+      "end": {
+        "id": "research-output"
+      },
+      "createdAt": "2026-03-09T15:39:10.994Z",
+      "updatedAt": "2026-03-09T15:39:10.994Z",
+      "version": 1
+    },
+    {
+      "id": "zone-upgrades",
+      "type": "rectangle",
+      "x": 0,
+      "y": 240,
+      "width": 900,
+      "height": 170,
+      "backgroundColor": "#f8f9fa",
+      "strokeColor": "#868e96",
+      "strokeWidth": 1,
+      "roughness": 0,
+      "opacity": 35,
+      "roundness": {
+        "type": 3
+      },
+      "fillStyle": "solid",
+      "createdAt": "2026-03-09T15:39:10.994Z",
+      "updatedAt": "2026-03-09T15:39:10.994Z",
+      "version": 1
+    },
+    {
+      "id": "zone-label-upgrades",
+      "type": "text",
+      "x": 10,
+      "y": 245,
+      "width": 200,
+      "height": 25,
+      "strokeColor": "#868e96",
+      "roughness": 0,
+      "text": "UPGRADES (v1 → v2)",
+      "fontSize": 16,
+      "fontFamily": 3,
+      "createdAt": "2026-03-09T15:39:10.994Z",
+      "updatedAt": "2026-03-09T15:39:10.994Z",
+      "version": 1
+    },
+    {
+      "id": "mmjcjnd6spp0pzpqs6",
+      "type": "arrow",
+      "x": 390.5118119794365,
+      "y": 188.16956058421573,
+      "strokeColor": "#9c36b5",
+      "strokeWidth": 2,
+      "roughness": 0,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          -233.1664811017302,
+          100.6129336260891
+        ]
+      ],
+      "start": {
+        "id": "research-output"
+      },
+      "end": {
+        "id": "upgrade-styles"
+      },
+      "createdAt": "2026-03-09T15:39:10.994Z",
+      "updatedAt": "2026-03-09T15:39:10.994Z",
+      "version": 1
+    },
+    {
+      "id": "upgrade-styles",
+      "type": "rectangle",
+      "x": 20,
+      "y": 290,
+      "width": 130,
+      "height": 60,
+      "backgroundColor": "#b2f2bb",
+      "strokeColor": "#2f9e44",
+      "strokeWidth": 2,
+      "roughness": 0,
+      "label": {
+        "text": "6 Style\nPresets"
+      },
+      "roundness": {
+        "type": 3
+      },
+      "fillStyle": "solid",
+      "createdAt": "2026-03-09T15:39:10.994Z",
+      "updatedAt": "2026-03-09T15:39:10.994Z",
+      "version": 1
+    },
+    {
+      "id": "upgrade-colors",
+      "type": "rectangle",
+      "x": 170,
+      "y": 290,
+      "width": 130,
+      "height": 60,
+      "backgroundColor": "#b2f2bb",
+      "strokeColor": "#2f9e44",
+      "strokeWidth": 2,
+      "roughness": 0,
+      "label": {
+        "text": "6 Color\nRecipes"
+      },
+      "roundness": {
+        "type": 3
+      },
+      "fillStyle": "solid",
+      "createdAt": "2026-03-09T15:39:10.994Z",
+      "updatedAt": "2026-03-09T15:39:10.994Z",
+      "version": 1
+    },
+    {
+      "id": "upgrade-templates",
+      "type": "rectangle",
+      "x": 320,
+      "y": 290,
+      "width": 130,
+      "height": 60,
+      "backgroundColor": "#b2f2bb",
+      "strokeColor": "#2f9e44",
+      "strokeWidth": 2,
+      "roughness": 0,
+      "label": {
+        "text": "6 Diagram\nTemplates"
+      },
+      "roundness": {
+        "type": 3
+      },
+      "fillStyle": "solid",
+      "createdAt": "2026-03-09T15:39:10.994Z",
+      "updatedAt": "2026-03-09T15:39:10.994Z",
+      "version": 1
+    },
+    {
+      "id": "upgrade-mermaid",
+      "type": "rectangle",
+      "x": 470,
+      "y": 290,
+      "width": 130,
+      "height": 60,
+      "backgroundColor": "#b2f2bb",
+      "strokeColor": "#2f9e44",
+      "strokeWidth": 2,
+      "roughness": 0,
+      "label": {
+        "text": "Mermaid-First\nWorkflow"
+      },
+      "roundness": {
+        "type": 3
+      },
+      "fillStyle": "solid",
+      "createdAt": "2026-03-09T15:39:10.994Z",
+      "updatedAt": "2026-03-09T15:39:10.994Z",
+      "version": 1
+    },
+    {
+      "id": "upgrade-quality",
+      "type": "rectangle",
+      "x": 620,
+      "y": 290,
+      "width": 130,
+      "height": 60,
+      "backgroundColor": "#ffd8a8",
+      "strokeColor": "#e8590c",
+      "strokeWidth": 2,
+      "roughness": 0,
+      "label": {
+        "text": "Isomorphism +\nEducation Tests"
+      },
+      "roundness": {
+        "type": 3
+      },
+      "fillStyle": "solid",
+      "createdAt": "2026-03-09T15:39:10.994Z",
+      "updatedAt": "2026-03-09T15:39:10.994Z",
+      "version": 1
+    },
+    {
+      "id": "upgrade-advanced",
+      "type": "rectangle",
+      "x": 770,
+      "y": 290,
+      "width": 110,
+      "height": 60,
+      "backgroundColor": "#b2f2bb",
+      "strokeColor": "#2f9e44",
+      "strokeWidth": 2,
+      "roughness": 0,
+      "label": {
+        "text": "Advanced\nTechniques"
+      },
+      "roundness": {
+        "type": 3
+      },
+      "fillStyle": "solid",
+      "createdAt": "2026-03-09T15:39:10.994Z",
+      "updatedAt": "2026-03-09T15:39:10.994Z",
+      "version": 1
+    },
+    {
+      "id": "zone-output",
+      "type": "rectangle",
+      "x": 0,
+      "y": 450,
+      "width": 900,
+      "height": 170,
+      "backgroundColor": "#f8f9fa",
+      "strokeColor": "#868e96",
+      "strokeWidth": 1,
+      "roughness": 0,
+      "opacity": 35,
+      "roundness": {
+        "type": 3
+      },
+      "fillStyle": "solid",
+      "createdAt": "2026-03-09T15:39:10.994Z",
+      "updatedAt": "2026-03-09T15:39:10.994Z",
+      "version": 1
+    },
+    {
+      "id": "zone-label-output",
+      "type": "text",
+      "x": 10,
+      "y": 455,
+      "width": 200,
+      "height": 25,
+      "strokeColor": "#868e96",
+      "roughness": 0,
+      "text": "SKILL VARIANTS",
+      "fontSize": 16,
+      "fontFamily": 3,
+      "createdAt": "2026-03-09T15:39:10.994Z",
+      "updatedAt": "2026-03-09T15:39:10.994Z",
+      "version": 1
+    },
+    {
+      "id": "skill-claude",
+      "type": "rectangle",
+      "x": 80,
+      "y": 500,
+      "width": 200,
+      "height": 70,
+      "backgroundColor": "#eebefa",
+      "strokeColor": "#9c36b5",
+      "strokeWidth": 2,
+      "roughness": 0,
+      "label": {
+        "text": "Claude Code\nMCP + REST API"
+      },
+      "roundness": {
+        "type": 3
+      },
+      "fillStyle": "solid",
+      "createdAt": "2026-03-09T15:39:10.994Z",
+      "updatedAt": "2026-03-09T15:39:10.994Z",
+      "version": 1
+    },
+    {
+      "id": "skill-opencode",
+      "type": "rectangle",
+      "x": 350,
+      "y": 500,
+      "width": 200,
+      "height": 70,
+      "backgroundColor": "#eebefa",
+      "strokeColor": "#9c36b5",
+      "strokeWidth": 2,
+      "roughness": 0,
+      "label": {
+        "text": "OpenCode / Codex\nREST API"
+      },
+      "roundness": {
+        "type": 3
+      },
+      "fillStyle": "solid",
+      "createdAt": "2026-03-09T15:39:10.994Z",
+      "updatedAt": "2026-03-09T15:39:10.994Z",
+      "version": 1
+    },
+    {
+      "id": "skill-universal",
+      "type": "rectangle",
+      "x": 620,
+      "y": 500,
+      "width": 200,
+      "height": 70,
+      "backgroundColor": "#eebefa",
+      "strokeColor": "#9c36b5",
+      "strokeWidth": 2,
+      "roughness": 0,
+      "label": {
+        "text": "Universal\nAll Interfaces"
+      },
+      "roundness": {
+        "type": 3
+      },
+      "fillStyle": "solid",
+      "createdAt": "2026-03-09T15:39:10.994Z",
+      "updatedAt": "2026-03-09T15:39:10.994Z",
+      "version": 1
+    },
+    {
+      "id": "mmjcjnd6c1s5vja068i",
+      "type": "arrow",
+      "x": 101.4891247400559,
+      "y": 357.3174928327581,
+      "strokeColor": "#2f9e44",
+      "strokeWidth": 1,
+      "roughness": 0,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          59.812448194306796,
+          135.36501433448382
+        ]
+      ],
+      "start": {
+        "id": "upgrade-styles"
+      },
+      "end": {
+        "id": "skill-claude"
+      },
+      "createdAt": "2026-03-09T15:39:10.994Z",
+      "updatedAt": "2026-03-09T15:39:10.994Z",
+      "version": 1
+    },
+    {
+      "id": "mmjcjnd6fhk4skkxeuk",
+      "type": "arrow",
+      "x": 225.34291539548775,
+      "y": 357.75042163582054,
+      "strokeColor": "#2f9e44",
+      "strokeWidth": 1,
+      "roughness": 0,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          -34.40676102353365,
+          134.4991567283589
+        ]
+      ],
+      "start": {
+        "id": "upgrade-colors"
+      },
+      "end": {
+        "id": "skill-claude"
+      },
+      "createdAt": "2026-03-09T15:39:10.994Z",
+      "updatedAt": "2026-03-09T15:39:10.994Z",
+      "version": 1
+    },
+    {
+      "id": "mmjcjnd6pa4v2ribqy",
+      "type": "arrow",
+      "x": 396.38488345207105,
+      "y": 357.6576914183889,
+      "strokeColor": "#2f9e44",
+      "strokeWidth": 1,
+      "roughness": 0,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          40.718605188881156,
+          134.68461716322224
+        ]
+      ],
+      "start": {
+        "id": "upgrade-templates"
+      },
+      "end": {
+        "id": "skill-opencode"
+      },
+      "createdAt": "2026-03-09T15:39:10.994Z",
+      "updatedAt": "2026-03-09T15:39:10.994Z",
+      "version": 1
+    },
+    {
+      "id": "mmjcjnd6pq48m6nvvc",
+      "type": "arrow",
+      "x": 520.1982637687522,
+      "y": 357.43968576139144,
+      "strokeColor": "#2f9e44",
+      "strokeWidth": 1,
+      "roughness": 0,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          -53.419783351457966,
+          135.1206284772171
+        ]
+      ],
+      "start": {
+        "id": "upgrade-mermaid"
+      },
+      "end": {
+        "id": "skill-opencode"
+      },
+      "createdAt": "2026-03-09T15:39:10.994Z",
+      "updatedAt": "2026-03-09T15:39:10.994Z",
+      "version": 1
+    },
+    {
+      "id": "mmjcjnd6zec3by2ymkt",
+      "type": "arrow",
+      "x": 691.1691257468863,
+      "y": 357.89605815944407,
+      "strokeColor": "#e8590c",
+      "strokeWidth": 1,
+      "roughness": 0,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          21.847795017855447,
+          134.20788368111187
+        ]
+      ],
+      "start": {
+        "id": "upgrade-quality"
+      },
+      "end": {
+        "id": "skill-universal"
+      },
+      "createdAt": "2026-03-09T15:39:10.995Z",
+      "updatedAt": "2026-03-09T15:39:10.995Z",
+      "version": 1
+    },
+    {
+      "id": "mmjcjnd7pfcarxjccsa",
+      "type": "arrow",
+      "x": 806.8381548212624,
+      "y": 357.18854012789143,
+      "strokeColor": "#2f9e44",
+      "strokeWidth": 1,
+      "roughness": 0,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          -66.23444917740846,
+          135.62291974421714
+        ]
+      ],
+      "start": {
+        "id": "upgrade-advanced"
+      },
+      "end": {
+        "id": "skill-universal"
+      },
+      "createdAt": "2026-03-09T15:39:10.995Z",
+      "updatedAt": "2026-03-09T15:39:10.995Z",
+      "version": 1
+    },
+    {
+      "id": "title",
+      "type": "text",
+      "x": 250,
+      "y": -50,
+      "width": 400,
+      "height": 35,
+      "strokeColor": "#1e1e1e",
+      "roughness": 0,
+      "text": "Excalidraw AI Skills — Architecture",
+      "fontSize": 24,
+      "fontFamily": 3,
+      "createdAt": "2026-03-09T15:39:10.996Z",
+      "updatedAt": "2026-03-09T15:39:10.996Z",
+      "version": 1
+    },
+    {
+      "id": "meta-note",
+      "type": "text",
+      "x": 180,
+      "y": 640,
+      "width": 550,
+      "height": 25,
+      "strokeColor": "#868e96",
+      "roughness": 0,
+      "text": "This diagram was created by an AI agent using the skill it documents.",
+      "fontSize": 14,
+      "fontFamily": 3,
+      "createdAt": "2026-03-09T15:39:10.996Z",
+      "updatedAt": "2026-03-09T15:39:10.996Z",
+      "version": 1
+    }
+  ],
+  "appState": {
+    "viewBackgroundColor": "#ffffff",
+    "gridSize": null
+  }
+}
